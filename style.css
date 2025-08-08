@@ -4,6 +4,14 @@ margin: 0%;
 box-sizing: border-box;
 
 }
+@font-face {
+    font-family: 'PressStart2P-Regular';
+    src: url(assets/fonts/PressStart2P-Regular.ttf);
+}
+@font-face {
+    font-family: 'Quantico-Regular';
+    src: url(assets/fonts/Quantico-Regular.ttf);
+}
 
 .topnavbar{
 background-color: #333;
@@ -11,26 +19,133 @@ overflow: hidden;
 padding-bottom: 1%;
 padding-top: 1%;
 text-align: right;
+font-family: 'PressStart2P-Regular';
+font-size: 0.65rem;
 }
 
 .topnavbar a{
     color: white;
-    text-align: center;
     text-decoration: none;
-    padding: 14px 16px;
-    
+    padding: 14px 16px; 
+}
+
+.topnavbar a:hover{
+    color: #333;
+    background-color: #ddd;
 }
 
 body{
     background-color: #6B778C;
+    font-family: 'Quantico-Regular';
+    padding: 20px;
+}
+
+/*h1 */
+h1{
+    color: #ddd;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+}
+
+/*h2 */
+h2{
+    color: #ddd;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+/*p*/
+p{
+    color: #ddd;
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+li{
+    font-size: 1.6rem;
+    color: #ddd;
+}
+
+/* <!--Sobre mi--> */
+ .about_me{
+font-size: 2vw;
+color: #ddd;
+    }
+
+#techie{
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-bottom: 1rem;
+    width: 30%;
+    height: auto;
+}
+
+/*<!--Proyectos-->*/
+ 
+.proyecto1, .proyecto2, .proyecto3{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 3px 15px rgba(248, 245, 245, 0.932);
+    padding-left: 1vw;
+    padding-right: 1vw;
+    padding-top: 1vw;
+    padding-bottom: 0.3vw;
+    margin-right: 0.1vw;
+    margin-bottom: 1vw;
+    text-align: left;
+    font-size: 1.5rem;
+    color: #ddd;  
 }
 
 
+.img_prj{
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+           
+}
+
+
+/* <!--Footer--> */
 footer{
 background-color: #333;
 overflow: hidden;
-text-decoration: none;
 padding-bottom: 1%;
 padding-top: 1%;
+width: 100%;
+text-align: left;
+position: bottom;
+font-family: 'PressStart2P-Regular';
+font-size: 0.45rem;
+}
 
+footer a{
+margin-left: 1%;
+text-decoration: none;
+color: white;
+}
+
+
+footer a:hover{
+color: #333;
+background-color: #ddd;
+}
+
+
+/*<!--Version movil-->*/
+@media screen and (max-width: 600px) {
+.topnavbar a{
+    float: none;
+    width: 100%;
+    display: block;
+    text-align: right;
+
+}
+.proyecto1, .proyecto2, .proyecto3{
+float: none;
+width: 100%;
+}
+
+    
 }
