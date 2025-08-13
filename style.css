@@ -141,7 +141,7 @@ color: #ddd;
 }
 
 .logos1, .logos2 img{
-    max-width: 60%;
+    max-width: 100%;
     height: auto;
     margin: 10px;
     border-radius: 30px;        
@@ -413,7 +413,7 @@ align-items: center;
     flex-wrap: wrap;
 }
 #JS_icon{
- padding-top: 20%;
+    padding-top: 20%;
     max-height: auto;
     max-width: 80%;
     display: block;
