@@ -22,35 +22,37 @@
 <section>
 <h1>Contacto</h1>
 <div>
-<p class="contacto">Puedes encontrarme (¡y contactarme!) por aquí</p></div>
+<p class="contacto">Puedes encontrarme (¡y contactarme!) por aquí:</p></div>
 
 <div>
-<form action="https://formsubmit.co/ev.gherz@gmail.com" method="POST"></form>
- <div class="formulario">
-    <label for="Asunto">Asunto:</label>
-    <input type="text" placeholder="Asunto" aria-required="true"><br>
+    <form target="_blank" action="https://formsubmit.co/ev.gherz@gmail.com" method="POST">
+    <form id="formulario"> 
+        <div class="formulario">
+            <label for="asunto">Asunto:</label>
+            <input type="text" id="asunto" name="asunto" placeholder="Asunto" required minlength="3" maxlength="35">
+        </div>
+        <div class="formulario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre" id="nombre" placeholder="Nombre" required minlength="3" maxlength="15">
+        </div>
+        <div class="formulario">
+            <label for="apellido">Apellido:</label>
+            <input type="text" name="apellido" id="apellido" placeholder="Apellido" required minlength="3" maxlength="25">
+        </div>
+        <div class="formulario">
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+        </div>
+        <div class="formulario">
+            <label for="mensaje">Mensaje:</label>
+            <input type="text" name="mensaje" id="mensaje" placeholder="Mensaje" required minlength="1" maxlength="250"><br><br>
+            <button type="submit" id="submit">Enviar</button>
+        </div>
+        <div id="resultado" class="error"></div>
+    </form>
 </div>
-<div class="formulario">
-    <label for="nombre">Nombre:</label>
-    <input type="text" placeholder="Nombre" aria-required="true"><br>
-</div>
- <div class="formulario">
-    <label for="Apellido">Apellido:</label>
-    <input type="text" placeholder="Apellido" aria-required="true"><br>
-</div>
-
- <div class="formulario">
-    <label for="Email">Email:</label>
-    <input type="email" placeholder="Email" aria-required="true"><br>
-</div>
- <div class="formulario">
-    <label for="Mensaje">Mensaje:</label>
-    <input type="text" placeholder="Mensaje"><br>
-    <button type="submit" class="submit-button">Enviar</button>
-</div>
-
 <div class="linkedin">
-<p>También puedes encontrarme en</p>
+<p>También puedes encontrarme en:</p>
 <a href="https://es.linkedin.com/in/eva-garc%C3%ADa?trk=profile-badge" target="_blank" rel="noreferrer">
 <img src="assets/img/Linkedin-Logo-PNG-Photo.png" id="linkedin"> </a></div>
 </div>
@@ -58,7 +60,7 @@
 <footer>
 <div class="footer">
     <a href="Aviso legal">Aviso legal</a>
-    <a href="Cookies">Cookies</a>
+    <a href="/pol_prot_datos.html">Cookies</a>
     <a href="https://es.linkedin.com/in/eva-garc%C3%ADa?trk=profile-badge" target="_blank" referrerpolicy="noreferrer">© Eva García 2025</a>
 </div>
 
