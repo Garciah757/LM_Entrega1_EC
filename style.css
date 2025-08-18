@@ -27,7 +27,6 @@ header.cabecera{
     cursor: pointer;
     transition: transform 0.3s ease;
     text-decoration: none;
-
     }
 .boton-menu:hover{
     transform: scale(1.1);
@@ -265,7 +264,7 @@ background-color: #ddd;
 
 
 /*<!--Version movil-->*/
-@media screen and (min-width: 700px) {
+@media screen and (max-width: 700px) {
 .header.cabecera{
      display: none;
      flex-direction: column;
@@ -331,9 +330,6 @@ align-items: center;
      padding: 15px 20px;
      box-shadow: 0 6px 10px #01C1CA;
      z-index: 100;
-}
-.topnavbar{
-    display: flex;
 }
 
 .topnavbar {
@@ -414,8 +410,22 @@ align-items: center;
 }
 }
 
-@media screen and (max-width: 1025px) {
-.topnavbar a{
+@media screen and (max-width: 1024px) {
+.header.cabecera{
+     display: block;
+     flex-direction: column;
+     gap: 12px;
+     background-color: #333;
+     position: absolute;
+     top:100%;
+     right: 0;
+     left: 0;
+     padding: 15px 20px;
+     box-shadow: 0 6px 10px #01C1CA;
+     z-index: 100;
+}
+
+    .topnavbar a{
     float: none;
     width: 100%;
     display: block;
@@ -440,11 +450,27 @@ align-items: center;
 }
 }
 
-@media screen and (min-width: 2400px) {
+@media screen and (min-width: 1024px) {
+.header.cabecera{
+     display: block;
+     flex-direction: column;
+     gap: 12px;
+     background-color: #333;
+     position: absolute;
+     top:100%;
+     right: 0;
+     left: 0;
+     padding: 15px 20px;
+     box-shadow: 0 6px 10px #01C1CA;
+     z-index: 100;
+}
+#boton-menu{
+    display: none;
+}
 .topnavbar a{
-    overflow: hidden;
     float: none;
     width: 100%;
+    display: block;
     text-align: right;
 }
 
